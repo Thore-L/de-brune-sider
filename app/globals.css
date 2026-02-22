@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  /* === Core Theme Colors === */
+
+  --color-bg-main: #6b6a5c;        /* dark olive-brown (current page bg) */
+  --color-bg-surface: #f3efdc;     /* light warm surface */
+  --color-bg-muted: #2f2f2c;       /* dark card background */
+  --color-accent: #b4584a;         /* red accent */
+  --color-success: #6a7a57;        /* open badge */
+  --color-danger: #b4584a;         /* closed badge */
+
+  --color-text-light: #f3efdc;
+  --color-text-dark: #1c1c1a;
+  
+  /* === Default Colors === */
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-h1 {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .text-h2 {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .text-h3 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .text-body {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}
